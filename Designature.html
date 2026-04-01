@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Course Project</title>
+<link rel="icon" href="images/icon.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="sidebar" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="closemenu">Close Menu</a>
+  <div class="sidebar-header">
+    <h3><b>Designature</b></h3>
+  </div>
+  <div class="sidebar-nav">
+    <a href="#" onclick="w3_close()" class="nav">Home</a> 
+    <a href="#showcase" onclick="w3_close()" class="nav">Showcase</a> 
+    <a href="#services" onclick="w3_close()" class="nav">Services</a> 
+    <a href="#designers" onclick="w3_close()" class="nav">Designers</a> 
+    <a href="#packages" onclick="w3_close()" class="nav">Packages</a>
+    <a href="#quiz" onclick="w3_close()" class="nav">Quiz</a>
+    <a href="#contact" onclick="w3_close()" class="nav">Contact</a>
+  </div>
+  <div class="theme-switch">
+  <button id="modeBtn" onclick="switchMode()">Dark Mode</button>
+</div>
+</nav>
+
+<!-- Top menu on small screens -->
+<header class="mobile-header">
+  <a href="javascript:void(0)" class="menu-open" onclick="w3_open()">☰</a>
+  <span>Designature</span>
+  <button id="modeMobile" onclick="switchMode()" class="mobilemode">&#9789;</button>
+</header>
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="overlay" onclick="w3_close()" title="close side menu" id="myOverlay"></div>
+
+
+<main>
+
+  <!-- Header -->
+  <div class="container" id="showcase">
+    <h1 class="slogan">Where design becomes your <strong style="color: indigo">signature</strong></h1>
+    <p><q>Designature is a modern interior design startup dedicated to transforming spaces into personalized, functional, and inspiring environments. 
+      We believe every interior should reflect the unique identity of its owner — elegant, intentional, and timeless.</q></p>
+    <h1 class="section-title"><b>Showcase.</b></h1>
+    <hr>
+  </div>
+  
+  <!-- Photo grid (modal) -->
+  <div class="photo-showcase">
+    <div class="column">
+      <img src="images/img1.jpg" onclick="onClick(this)" alt="Modern Country">
+      <img src="images/img2.jpg" onclick="onClick(this)" alt="Light Dining Area">
+      <img src="images/img3.jpg" onclick="onClick(this)" alt="Modern Living Room">
+    </div>
+
+    <div class="column">
+      <img src="images/img4.jpg" onclick="onClick(this)" alt="Light Living Room">
+      <img src="images/img5.jpg" onclick="onClick(this)" alt="Modern Bedroom">
+      <img src="images/img6.jpg" onclick="onClick(this)" alt="Dining and Living Room in One Space">
+    </div>
+  </div>
+
+  <!-- Modal for full size images on click-->
+  <div id="modal01" class="modal" onclick="this.style.display='none'">
+    <span class="modal-close">×</span>
+    <div class="modal-content">
+      <img id="img01" class="modal-image">
+      <p id="caption"></p>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <div class="container" id="services">
+    <h1 class="section-title"><b>Services.</b></h1>
+    <hr>
+    <p>Designature is a forward-thinking interior design startup dedicated to creating refined, personalized spaces that reflect the identity and lifestyle of each client. 
+      We offer comprehensive interior design services that include residential and commercial space planning, full-home and single-room redesign, 2D layouts and 3D visualizations, concept development and mood boards, furniture and material selection, lighting design, renovation guidance, contractor coordination, project supervision, and complete turnkey transformations. 
+      In addition, we provide virtual consultations for clients who need professional advice on layout optimization, color palettes, décor styling, and curated shopping lists. 
+      Every project is approached with attention to detail, functionality, and aesthetic harmony, ensuring that the final result is both beautiful and practical.</p>
+  </div>
+  
+  <!-- Designers -->
+  <div class="container" id="designers">
+    <h1 class="section-title"><b>Designers.</b></h1>
+    <hr>
+    <p>The best team in the world.</p>
+    <p>Our team consists of talented interior designers, architects, 3D visualization specialists, and project managers who collaborate closely to bring each concept to life. 
+      We believe that great design is a collective effort, combining creativity, technical expertise, and strong communication.
+    </p>
+    <p><b>Our designers are thoughtfully chosen</b>:</p>
+  </div>
+
+  <!-- The Team -->
+  <div class="team">
+    <div class="team-member">
+      <div class="team-info">
+        <img src="images/ceo.jpg" alt="Nuray">
+        <div class="container">
+          <h3>Nuray Dauletova</h3>
+          <p class="role">CEO &amp; Founder</p>
+          <p>Designature was founded and is led by its CEO, Nuray Dauletova, an experienced visionary designer. 
+            Nuray established <em>Designature</em> with the belief that interior design should not only follow trends but create timeless environments that feel deeply personal.
+            Under her leadership, Designature continues to grow as a brand that values quality, transparency, and meaningful design experiences. </p>
+      </div>
+     </div>
+    </div>
+    <div class="team-member"> 
+      <div class="team-info"> 
+        <img src="images/designer1.jpg" alt="Joanna"> 
+        <div class="container"> 
+          <h3>Joanna Gaines</h3> 
+          <p class="role">Creative Director</p> 
+          <p>Joanna Gaines is a New York Times bestselling author and the Editor in Chief of Magnolia Journal.
+        Joanna Gaines has built a design empire in just six years.
+        Since Fixer Upper debuted on HGTV in 2013, the designer and TV personality has established collaborations with giant companies like Target and Anthropologie, created a magazine, produced books, and popularised shiplap and farmhouse-style decor.
+          </p> 
+        </div> 
+      </div> 
+    </div> 
+    <div class="team-member"> 
+      <div class="team-info"> 
+        <img src="images/designer2.jpg" alt="Nate"> 
+        <div class="container"> 
+          <h3>Nate Berkus</h3> 
+          <p class="role">Designer</p> 
+          <p>Nate Berkus made his television debut on The Oprah Winfrey Show in 2002, and he swiftly rose to prominence as one of Americas top design talents. 
+            His namesake business, which he began at the age of 24 in 1995, attracts a diverse range of high-profile clientele, including Ricky Martin, and Berkus has collaborated on product lines with Target, Kravet, the Shade Store, and Framebridge.</p> 
+        </div> 
+      </div> 
+    </div> 
+  </div>
+
+  <!-- Packages / Pricing Tables -->
+  <div class="container" id="packages">
+    <h1 class="section-title"><b>Packages.</b></h1>
+    <hr>
+    <p>Our pricing is structured to provide flexibility while maintaining premium quality.
+  Projects are tailored to the scope, size, and complexity of each space.
+    </p>
+  </div>
+
+  <div class="pricing">
+    <div class="pricing-table">
+      <ul class="price-list">
+        <li class="price-header">Basic</li>
+        <li class="price">Consultation</li>
+        <li class="price">Space planning layout</li>
+        <li class="price">Concept design</li>
+        <li class="price">Moodboard</li>
+        <li class="price">20% furniture discount</li>
+        <li class="price-amount">
+          <h2>299 000 KZT</h2>
+          <span class="note">per room</span>
+        </li>
+        <li class="price-button">
+          <button>Sign Up</button>
+        </li>
+      </ul>
+    </div>
+        
+     <div class="pricing-table">
+      <ul class="price-list">
+        <li class="price-header">Pro</li>
+        <li class="price">Everything from the basic package</li>
+        <li class="price">Full design</li>
+        <li class="price">2D + 3D visual model</li>
+        <li class="price">Detailed material and furniture selection</li>
+        <li class="price">50% furniture discount</li>
+        <li class="price-amount">
+          <h2>499 000 KZT</h2>
+          <span class="note">per room</span>
+        </li>
+        <li class="price-button">
+          <button>Sign Up</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+ <!--quiz to get discount-->
+<div class="container" id="quiz">
+  <h1 class="section-title"><b>Quiz.</b></h1>
+  <hr>
+  <p>Answer a few questions about your style preferences and find out what discount you can get on your first project!</p>
+</div>
+
+<div class="quiz-wrapper">
+  <div class="quiz-question" id="q1">
+    <p class="question-text">1. What type of space are you looking to design?</p>
+    <div class="quiz-options">
+      <label><input type="radio" name="q1" value="1"> A single room</label>
+      <label><input type="radio" name="q1" value="2"> Multiple rooms</label>
+      <label><input type="radio" name="q1" value="3"> Full apartment or house</label>
+      <label><input type="radio" name="q1" value="4"> Commercial space</label>
+    </div>
+  </div>
+
+  <div class="quiz-question" id="q2">
+    <p class="question-text">2. What is your preferred design style?</p>
+    <div class="quiz-options">
+      <label><input type="radio" name="q2" value="1"> Modern & Minimalist</label>
+      <label><input type="radio" name="q2" value="2"> Classic & Timeless</label>
+      <label><input type="radio" name="q2" value="3"> Bohemian & Eclectic</label>
+      <label><input type="radio" name="q2" value="4"> I'm not sure yet</label>
+    </div>
+  </div>
+
+  <div class="quiz-question" id="q3">
+    <p class="question-text">3. When are you planning to start your project?</p>
+    <div class="quiz-options">
+      <label><input type="radio" name="q3" value="3"> As soon as possible</label>
+      <label><input type="radio" name="q3" value="2"> Within the next 3 months</label>
+      <label><input type="radio" name="q3" value="1"> In 6+ months</label>
+      <label><input type="radio" name="q3" value="1"> Just browsing for now</label>
+    </div>
+  </div>
+
+  <div class="quiz-question" id="q4">
+    <p class="question-text">4. Have you worked with an interior designer before?</p>
+    <div class="quiz-options">
+      <label><input type="radio" name="q4" value="2"> Yes, and I loved it</label>
+      <label><input type="radio" name="q4" value="1"> Yes, but it wasn't the right fit</label>
+      <label><input type="radio" name="q4" value="3"> No, this would be my first time</label>
+      <label><input type="radio" name="q4" value="2"> No, but I've done a lot of research</label>
+    </div>
+  </div>
+
+  <div class="quiz-question" id="q5">
+    <p class="question-text">5. What matters most to you in the final result?</p>
+    <div class="quiz-options">
+      <label><input type="radio" name="q5" value="1"> Staying within budget</label>
+      <label><input type="radio" name="q5" value="2"> Unique and personal style</label>
+      <label><input type="radio" name="q5" value="3"> Functionality and comfort</label>
+      <label><input type="radio" name="q5" value="2"> Impressing guests</label>
+    </div>
+  </div>
+
+  <button class="submit-button" onclick="submitQuiz()">Get My Discount</button>
+
+  <div id="quizResult" class="quiz-result" style="display: none;">
+    <h2 id="resultTitle"></h2>
+    <p id="resultDiscount"></p>
+    <p id="resultMessage"></p>
+  </div>
+</div>
+  
+  <!-- Contact -->
+  <div class="container" id="contact">
+    <h1 class="section-title"><b>Contact.</b></h1>
+    <hr>
+    <p>Do you want us to style your home? Fill out the form or stop by our office!</p>
+    <h3>Form</h3>
+    <form action="/action_page.php" target="_blank">
+      <div class="form">
+        <label>Name</label>
+        <input class="input" type="text" name="Name" required>
+      </div>
+      <div class="form">
+        <label>Email</label>
+        <input class="input" type="email" name="Email" required>
+      </div>
+      <div class="form">
+        <label>Message</label>
+        <input class="input" type="text" name="Message" required>
+      </div>
+      <button type="submit" class="submit-button">Send Message</button>
+    </form>  
+      <h3>Our Office</h3>
+      <p>Qabanbay Batyr Ave 53, Astana<br>
+        Open Mon-Fri: 9:00 - 18:00</p>
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2505.971672210371!2d71.3981646!3d51.0905303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x424585a5651070df%3A0xa0e423d92f946f00!2sNazarbayev%20University!5e0!3m2!1sen!2skz!4v1771173606987!5m2!1sen!2skz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+
+<!-- End page content -->
+</main>
+
+<!-- W3.CSS Container -->
+<footer>
+  <p class="footer-text">
+    Template from
+    <a href="https://www.w3schools.com/w3css/default.asp"
+       title="W3.CSS"
+       target="_blank"
+       class="footer-link">
+       w3.css
+    </a>
+  </p>
+</footer>
+
+<script>
+ // was in the template
+function w3_open() {
+  if (window.innerWidth <= 992) {
+    document.getElementById("mySidebar").style.display = "block";
+    document.getElementById("myOverlay").style.display = "block";
+  }
+}
+
+function w3_close() {
+  if (window.innerWidth <= 992) {
+    document.getElementById("mySidebar").style.display = "none";
+    document.getElementById("myOverlay").style.display = "none";
+  }
+}
+
+  function onClick(element) {
+    document.getElementById("img01").src = element.src;
+    document.getElementById("modal01").style.display = "block";
+    document.getElementById("caption").innerHTML = element.alt;
+  }
+</script>
+<script src="script.js"></script>
+</body>
+</html>
